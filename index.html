@@ -10,128 +10,244 @@
 
   <header>
     <h1>🐱 Choisi ton chat</h1>
-    <p>Chats disponibles à l'adoption en Bretagne</p>
-    <span class="source">Source : <a href="https://www.30millionsdamis.fr/jagis/jadopte-un-animal/adoption/chat/en/bretagne/" target="_blank">30millionsdamis.fr</a> & associations locales</span>
+    <p>Chats &amp; chatons disponibles à l'adoption en Bretagne</p>
+    <span class="source">
+      Sources :
+      <a href="https://www.30millionsdamis.fr/jagis/jadopte-un-animal/adoption/chat/en/bretagne/" target="_blank">30millionsdamis.fr</a>,
+      <a href="https://www.arche-de-noe-brest.fr/adopter-un-animal" target="_blank">Arche de Noé Brest</a>,
+      <a href="https://manimalo.fr/nos-animaux" target="_blank">Manimalô</a>
+    </span>
   </header>
+
+  <div class="filtres">
+    <button class="filtre actif" data-filtre="tous">Tous (12)</button>
+    <button class="filtre" data-filtre="chaton">🍼 Chatons</button>
+    <button class="filtre" data-filtre="adulte">🐱 Adultes</button>
+    <button class="filtre" data-filtre="senior">🐾 Seniors</button>
+  </div>
 
   <main>
     <div class="grid">
 
-      <div class="card">
+      <!-- CHATONS -->
+
+      <div class="card" data-age="chaton">
         <div class="photo-wrap">
-          <img src="https://www.30millionsdamis.fr/uploads/_processed_/b/8/csm_ZOE7_120ab25786.jpeg" alt="Zoe" onerror="this.src='https://cataas.com/cat?width=320&height=220'" />
+          <img src="https://manimalo.fr/wp-content/uploads/2026/01/2-1.jpg" alt="Uriel"
+               onerror="this.src='https://cataas.com/cat?width=320&height=220'" />
+          <span class="badge male">Mâle</span>
+          <span class="badge chaton-badge">Chaton</span>
+        </div>
+        <div class="infos">
+          <div class="top"><h2>Uriel</h2><span class="age">7 mois</span></div>
+          <span class="race">Tigré roux — Europeen</span>
+          <p>Adorable tigré roux qui a fait de grands progrès en socialisation. Adore les câlins sur le canapé, un peu timide au mouvement. Cherche une famille patiente, sans enfants.</p>
+          <div class="bottom">
+            <span class="lieu">📍 Noyal-Châtillon (35) — Manimalô</span>
+            <span class="prix">Don suggéré</span>
+          </div>
+          <a class="btn" href="https://manimalo.fr/uriel" target="_blank">Voir la fiche</a>
+        </div>
+      </div>
+
+      <div class="card" data-age="chaton">
+        <div class="photo-wrap">
+          <img src="https://api.arche-noe.bzh/assets/ab1e1631-140b-47da-a22d-723c3782ef41?fit=cover&width=500&height=350&quality=100" alt="Ratatouille"
+               onerror="this.src='https://cataas.com/cat?width=320&height=220'" />
+          <span class="badge femelle">Femelle</span>
+          <span class="badge chaton-badge">Chaton</span>
+        </div>
+        <div class="infos">
+          <div class="top"><h2>Ratatouille</h2><span class="age">1 an</span></div>
+          <span class="race">Européenne écaille de tortue</span>
+          <p>Chatte au petit gabarit mais au grand cœur. Incroyablement proche de l'humain, roucoule et réclame des câlins à tout moment. Stérilisée, vaccinée, testée FIV/FELV négatif.</p>
+          <div class="bottom">
+            <span class="lieu">📍 Brest (29) — Arche de Noé</span>
+            <span class="prix">~155 €</span>
+          </div>
+          <a class="btn" href="https://www.arche-de-noe-brest.fr/adopter?id=2688" target="_blank">Voir la fiche</a>
+        </div>
+      </div>
+
+      <!-- ADULTES -->
+
+      <div class="card" data-age="adulte">
+        <div class="photo-wrap">
+          <img src="https://www.30millionsdamis.fr/uploads/_processed_/b/8/csm_ZOE7_120ab25786.jpeg" alt="Zoe"
+               onerror="this.src='https://cataas.com/cat?width=320&height=220'" />
           <span class="badge femelle">Femelle</span>
         </div>
         <div class="infos">
-          <div class="top">
-            <h2>Zoé</h2>
-            <span class="age">2 ans</span>
-          </div>
+          <div class="top"><h2>Zoé</h2><span class="age">2 ans</span></div>
           <span class="race">Chat Européen</span>
-          <p>Super maman d'une infinie gentillesse ! Adore la compagnie humaine, câline et affectueuse au quotidien.</p>
+          <p>Super maman d'une infinie gentillesse ! Adore la compagnie humaine, câline et affectueuse au quotidien. Vaccinée, identifiée.</p>
           <div class="bottom">
-            <span class="lieu">📍 Ecole du Chat de Quiberon (56)</span>
+            <span class="lieu">📍 Quiberon (56) — Ecole du Chat</span>
             <span class="prix">~180 €</span>
           </div>
           <a class="btn" href="https://www.30millionsdamis.fr/jagis/jadopte-un-animal/adopter/49283-zoe-chat-europeen-femelle/" target="_blank">Voir la fiche</a>
         </div>
       </div>
 
-      <div class="card">
+      <div class="card" data-age="adulte">
         <div class="photo-wrap">
-          <img src="https://www.30millionsdamis.fr/uploads/_processed_/6/1/csm_ZINNIA00_93a96f7f12.jpg" alt="Zinnia" onerror="this.src='https://cataas.com/cat?width=320&height=220'" />
+          <img src="https://www.30millionsdamis.fr/uploads/_processed_/8/8/csm_FARRAH0_9484fc0f44.jpg" alt="Farrah"
+               onerror="this.src='https://cataas.com/cat?width=320&height=220'" />
           <span class="badge femelle">Femelle</span>
         </div>
         <div class="infos">
-          <div class="top">
-            <h2>Zinnia</h2>
-            <span class="age">3 ans</span>
-          </div>
+          <div class="top"><h2>Farrah</h2><span class="age">2 ans</span></div>
           <span class="race">Chat Européen</span>
-          <p>Un peu timide au départ mais prend confiance rapidement. Aime observer depuis sa fenêtre et les encouragements par friandises.</p>
+          <p>Craintive au premier abord mais fait de grands progrès. Accepte le contact avec patience et douceur. Idéale dans un foyer calme sans enfants en bas âge.</p>
           <div class="bottom">
-            <span class="lieu">📍 Ecole du Chat de Quiberon (56)</span>
-            <span class="prix">~180 €</span>
-          </div>
-          <a class="btn" href="https://www.30millionsdamis.fr/jagis/jadopte-un-animal/adopter/49263-zinnia-chat-europeen-femelle/" target="_blank">Voir la fiche</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="photo-wrap">
-          <img src="https://www.30millionsdamis.fr/uploads/_processed_/8/8/csm_FARRAH0_9484fc0f44.jpg" alt="Farrah" onerror="this.src='https://cataas.com/cat?width=320&height=220'" />
-          <span class="badge femelle">Femelle</span>
-        </div>
-        <div class="infos">
-          <div class="top">
-            <h2>Farrah</h2>
-            <span class="age">2 ans</span>
-          </div>
-          <span class="race">Chat Européen</span>
-          <p>Craintive au premier abord mais fait de grands progrès. Accepte le contact avec patience et douceur, idéale dans un foyer calme.</p>
-          <div class="bottom">
-            <span class="lieu">📍 Ecole du Chat de Quiberon (56)</span>
+            <span class="lieu">📍 Quiberon (56) — Ecole du Chat</span>
             <span class="prix">~180 €</span>
           </div>
           <a class="btn" href="https://www.30millionsdamis.fr/jagis/jadopte-un-animal/adopter/49262-farrah-chat-europeen-femelle/" target="_blank">Voir la fiche</a>
         </div>
       </div>
 
-      <div class="card">
+      <div class="card" data-age="adulte">
         <div class="photo-wrap">
-          <img src="https://www.30millionsdamis.fr/uploads/_processed_/c/8/csm_INDIA4_2842959101.jpeg" alt="India" onerror="this.src='https://cataas.com/cat?width=320&height=220'" />
+          <img src="https://www.30millionsdamis.fr/uploads/_processed_/6/1/csm_ZINNIA00_93a96f7f12.jpg" alt="Zinnia"
+               onerror="this.src='https://cataas.com/cat?width=320&height=220'" />
           <span class="badge femelle">Femelle</span>
         </div>
         <div class="infos">
-          <div class="top">
-            <h2>India</h2>
-            <span class="age">8 ans</span>
-          </div>
+          <div class="top"><h2>Zinnia</h2><span class="age">3 ans</span></div>
           <span class="race">Chat Européen</span>
-          <p>Calme et affectueuse, adore observer les oiseaux depuis la fenêtre. Un tempérament posé, parfait pour un appartement.</p>
+          <p>Un peu timide au départ mais prend confiance rapidement. Aime observer depuis sa fenêtre et réagit bien aux encouragements par friandises.</p>
           <div class="bottom">
-            <span class="lieu">📍 Ecole du Chat de Quiberon (56)</span>
+            <span class="lieu">📍 Quiberon (56) — Ecole du Chat</span>
+            <span class="prix">~180 €</span>
+          </div>
+          <a class="btn" href="https://www.30millionsdamis.fr/jagis/jadopte-un-animal/adopter/49263-zinnia-chat-europeen-femelle/" target="_blank">Voir la fiche</a>
+        </div>
+      </div>
+
+      <div class="card" data-age="adulte">
+        <div class="photo-wrap">
+          <img src="https://manimalo.fr/wp-content/uploads/2025/07/1.jpg" alt="Léon"
+               onerror="this.src='https://cataas.com/cat?width=320&height=220'" />
+          <span class="badge male">Mâle</span>
+        </div>
+        <div class="infos">
+          <div class="top"><h2>Léon</h2><span class="age">3 ans</span></div>
+          <span class="race">Chat domestique</span>
+          <p>Timide au grand cœur : une fois à l'aise, réclame des câlins à grands coups de tête. Joueur, il apprécierait un compagnon félin. Compatible chiens et enfants patients. FIV+ (non contagieux au quotidien).</p>
+          <div class="bottom">
+            <span class="lieu">📍 Iffendic (35) — Manimalô</span>
+            <span class="prix">Don suggéré</span>
+          </div>
+          <a class="btn" href="https://manimalo.fr/leon" target="_blank">Voir la fiche</a>
+        </div>
+      </div>
+
+      <div class="card" data-age="adulte">
+        <div class="photo-wrap">
+          <img src="https://manimalo.fr/wp-content/uploads/2023/05/lucky.jpg" alt="Lucky"
+               onerror="this.src='https://cataas.com/cat?width=320&height=220'" />
+          <span class="badge male">Mâle</span>
+        </div>
+        <div class="infos">
+          <div class="top"><h2>Lucky</h2><span class="age">4 ans</span></div>
+          <span class="race">Chat domestique</span>
+          <p>Initialement timide, Lucky a appris à faire confiance et réclame maintenant des câlins. Adore jouer avec des ficelles. Préfère être le seul chat, foyer calme sans jeunes enfants.</p>
+          <div class="bottom">
+            <span class="lieu">📍 Romillé (35) — Manimalô</span>
+            <span class="prix">Don suggéré</span>
+          </div>
+          <a class="btn" href="https://manimalo.fr/lucky-2" target="_blank">Voir la fiche</a>
+        </div>
+      </div>
+
+      <div class="card" data-age="adulte">
+        <div class="photo-wrap">
+          <img src="https://api.arche-noe.bzh/assets/6ee1833f-1daa-47c2-a38d-9055cb3f9ae4?fit=cover&width=500&height=350&quality=100" alt="Salidou"
+               onerror="this.src='https://cataas.com/cat?width=320&height=220'" />
+          <span class="badge male">Mâle</span>
+        </div>
+        <div class="infos">
+          <div class="top"><h2>Salidou</h2><span class="age">5 ans</span></div>
+          <span class="race">Chat domestique</span>
+          <p>Plein de vie et joueur, curieux et expressif. Sensible, il a besoin de temps pour bâtir la confiance. Cherche une famille engagée, patiente. Seul chat, sans enfants ni chiens.</p>
+          <div class="bottom">
+            <span class="lieu">📍 Brest (29) — Arche de Noé</span>
+            <span class="prix">~120 €</span>
+          </div>
+          <a class="btn" href="https://www.arche-de-noe-brest.fr/adopter?id=2681" target="_blank">Voir la fiche</a>
+        </div>
+      </div>
+
+      <!-- SENIORS -->
+
+      <div class="card" data-age="senior">
+        <div class="photo-wrap">
+          <img src="https://www.30millionsdamis.fr/uploads/_processed_/c/8/csm_INDIA4_2842959101.jpeg" alt="India"
+               onerror="this.src='https://cataas.com/cat?width=320&height=220'" />
+          <span class="badge femelle">Femelle</span>
+        </div>
+        <div class="infos">
+          <div class="top"><h2>India</h2><span class="age">8 ans</span></div>
+          <span class="race">Chat Européen</span>
+          <p>Calme et affectueuse, adore observer les oiseaux depuis la fenêtre. Tempérament posé, parfait pour un appartement. Stérilisée, vaccinée, identifiée.</p>
+          <div class="bottom">
+            <span class="lieu">📍 Quiberon (56) — Ecole du Chat</span>
             <span class="prix">~120 €</span>
           </div>
           <a class="btn" href="https://www.30millionsdamis.fr/jagis/jadopte-un-animal/adopter/49070-india-chat-europeen-femelle/" target="_blank">Voir la fiche</a>
         </div>
       </div>
 
-      <div class="card">
+      <div class="card" data-age="senior">
         <div class="photo-wrap">
-          <img src="https://www.30millionsdamis.fr/uploads/_processed_/a/7/csm_DANA01_d5bbe2cfff.jpg" alt="Dana" onerror="this.src='https://cataas.com/cat?width=320&height=220'" />
+          <img src="https://www.30millionsdamis.fr/uploads/_processed_/a/7/csm_DANA01_d5bbe2cfff.jpg" alt="Dana"
+               onerror="this.src='https://cataas.com/cat?width=320&height=220'" />
           <span class="badge femelle">Femelle</span>
         </div>
         <div class="infos">
-          <div class="top">
-            <h2>Dana</h2>
-            <span class="age">8 ans</span>
-          </div>
+          <div class="top"><h2>Dana</h2><span class="age">8 ans</span></div>
           <span class="race">Chat Européen</span>
-          <p>Joueuse et réactive aux friandises, Dana sait se faire apprécier rapidement. Sociable et pleine de vie malgré son âge.</p>
+          <p>Joueuse et réactive aux friandises, Dana sait se faire apprécier rapidement. Sociable et pleine de vie malgré son âge. Stérilisée, vaccinée, identifiée.</p>
           <div class="bottom">
-            <span class="lieu">📍 Ecole du Chat de Quiberon (56)</span>
+            <span class="lieu">📍 Quiberon (56) — Ecole du Chat</span>
             <span class="prix">~120 €</span>
           </div>
           <a class="btn" href="https://www.30millionsdamis.fr/jagis/jadopte-un-animal/adopter/49069-dana-chat-europeen-femelle/" target="_blank">Voir la fiche</a>
         </div>
       </div>
 
-      <div class="card">
+      <div class="card" data-age="senior">
         <div class="photo-wrap">
-          <img src="https://www.30millionsdamis.fr/uploads/_processed_/2/a/csm_Aline_c9af679218.jpg" alt="Aline" onerror="this.src='https://cataas.com/cat?width=320&height=220'" />
-          <span class="badge femelle">Femelle</span>
-          <span class="badge senior">Senior</span>
+          <img src="https://api.arche-noe.bzh/assets/e4b8227a-1cb2-49ed-956d-2667493c3950?fit=cover&width=500&height=350&quality=100" alt="Jango"
+               onerror="this.src='https://cataas.com/cat?width=320&height=220'" />
+          <span class="badge male">Mâle</span>
         </div>
         <div class="infos">
-          <div class="top">
-            <h2>Aline</h2>
-            <span class="age">13 ans</span>
-          </div>
-          <span class="race">Chat Européen</span>
-          <p>Très douce et câline, Aline cherche un foyer calme pour ses vieux jours. Actuellement en famille d'accueil, elle mérite une retraite dorée.</p>
+          <div class="top"><h2>Jango</h2><span class="age">12 ans</span></div>
+          <span class="race">Européen — Noir et blanc</span>
+          <p>Boîte à ronrons avec option surprise ! Expressif et communicatif, affectueux mais à son rythme. Habitué à l'extérieur, apprécierait un accès jardin. Seul compagnon idéal.</p>
           <div class="bottom">
-            <span class="lieu">📍 Ker Kaz'h — village des chats (29)</span>
+            <span class="lieu">📍 Brest (29) — Arche de Noé</span>
+            <span class="prix">~80 €</span>
+          </div>
+          <a class="btn" href="https://www.arche-de-noe-brest.fr/adopter?id=2707" target="_blank">Voir la fiche</a>
+        </div>
+      </div>
+
+      <div class="card" data-age="senior">
+        <div class="photo-wrap">
+          <img src="https://www.30millionsdamis.fr/uploads/_processed_/2/a/csm_Aline_c9af679218.jpg" alt="Aline"
+               onerror="this.src='https://cataas.com/cat?width=320&height=220'" />
+          <span class="badge femelle">Femelle</span>
+          <span class="badge senior-badge">Senior</span>
+        </div>
+        <div class="infos">
+          <div class="top"><h2>Aline</h2><span class="age">13 ans</span></div>
+          <span class="race">Chat Européen</span>
+          <p>Très douce et câline, Aline cherche un foyer calme pour ses vieux jours. Actuellement en famille d'accueil, elle mérite une retraite dorée pleine d'amour.</p>
+          <div class="bottom">
+            <span class="lieu">📍 Ker Kaz'h (29) — Village des chats</span>
             <span class="prix">Don libre</span>
           </div>
           <a class="btn" href="https://www.30millionsdamis.fr/jagis/jadopte-un-animal/adopter/49036-aline-chat-euro-femelle/" target="_blank">Voir la fiche</a>
@@ -139,10 +255,12 @@
       </div>
 
     </div>
+
+    <p class="compteur"><span id="nb-affiches">12</span> chat(s) affiché(s)</p>
   </main>
 
   <footer>
-    <p>Les frais indiqués sont des estimations. Contactez directement l'association pour les tarifs exacts et disponibilités.</p>
+    <p>Les frais indiqués sont des estimations. Contactez directement l'association pour les tarifs exacts et disponibilités actuelles.</p>
   </footer>
 
   <script src="script.js"></script>

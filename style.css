@@ -30,11 +30,44 @@ header p {
 }
 
 .source {
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   opacity: 0.75;
 }
 
 .source a {
+  color: white;
+}
+
+.filtres {
+  display: flex;
+  justify-content: center;
+  gap: 0.7rem;
+  padding: 1.4rem 1rem;
+  flex-wrap: wrap;
+  background: #fff;
+  border-bottom: 1px solid #e8ddd5;
+}
+
+.filtre {
+  padding: 0.5rem 1.3rem;
+  border-radius: 20px;
+  border: 2px solid #ddd;
+  background: white;
+  cursor: pointer;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #666;
+  transition: all 0.2s;
+}
+
+.filtre:hover {
+  border-color: #d9541e;
+  color: #d9541e;
+}
+
+.filtre.actif {
+  background: #d9541e;
+  border-color: #d9541e;
   color: white;
 }
 
@@ -55,7 +88,7 @@ main {
   border-radius: 14px;
   overflow: hidden;
   box-shadow: 0 3px 14px rgba(0,0,0,0.09);
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition: transform 0.2s, box-shadow 0.2s, opacity 0.3s;
   display: flex;
   flex-direction: column;
 }
@@ -63,6 +96,10 @@ main {
 .card:hover {
   transform: translateY(-5px);
   box-shadow: 0 8px 24px rgba(0,0,0,0.14);
+}
+
+.card.masque {
+  display: none;
 }
 
 .photo-wrap {
@@ -82,24 +119,19 @@ main {
 
 .badge {
   position: absolute;
-  top: 10px;
-  font-size: 0.75rem;
-  font-weight: 600;
+  font-size: 0.72rem;
+  font-weight: 700;
   padding: 3px 9px;
   border-radius: 20px;
   color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
 }
 
-.badge.femelle {
-  right: 10px;
-  background: #c2638a;
-}
-
-.badge.senior {
-  right: 10px;
-  top: 38px;
-  background: #7a6a55;
-}
+.badge.femelle  { top: 10px; right: 10px; background: #c2638a; }
+.badge.male     { top: 10px; right: 10px; background: #3a7ec4; }
+.badge.chaton-badge  { top: 10px; left: 10px; background: #e8a020; }
+.badge.senior-badge  { top: 38px; right: 10px; background: #7a6a55; }
 
 .infos {
   padding: 1.1rem 1.2rem 1.2rem;
@@ -146,20 +178,23 @@ main {
   justify-content: space-between;
   align-items: center;
   margin-top: 0.3rem;
+  gap: 0.5rem;
+  flex-wrap: wrap;
 }
 
 .lieu {
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   color: #777;
 }
 
 .prix {
-  font-size: 1rem;
+  font-size: 0.95rem;
   font-weight: 700;
   color: #d9541e;
   background: #fdf1ec;
   padding: 3px 10px;
   border-radius: 10px;
+  white-space: nowrap;
 }
 
 .btn {
@@ -178,6 +213,13 @@ main {
 
 .btn:hover {
   background: #b8431a;
+}
+
+.compteur {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.88rem;
+  color: #aaa;
 }
 
 footer {
