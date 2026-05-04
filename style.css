@@ -6,144 +6,185 @@
 
 body {
   font-family: 'Segoe UI', sans-serif;
-  background: #fdf6ee;
+  background: #f5f0eb;
   color: #333;
   min-height: 100vh;
 }
 
 header {
   text-align: center;
-  padding: 2.5rem 1rem 1.5rem;
-  background: #ff8c42;
+  padding: 2.5rem 1rem 1.2rem;
+  background: #d9541e;
   color: white;
 }
 
 header h1 {
-  font-size: 2.5rem;
-  margin-bottom: 0.4rem;
+  font-size: 2.4rem;
+  margin-bottom: 0.3rem;
 }
 
 header p {
-  font-size: 1.1rem;
+  font-size: 1.05rem;
   opacity: 0.9;
+  margin-bottom: 0.5rem;
+}
+
+.source {
+  font-size: 0.8rem;
+  opacity: 0.75;
+}
+
+.source a {
+  color: white;
 }
 
 main {
-  max-width: 960px;
+  max-width: 1100px;
   margin: 2rem auto;
   padding: 0 1rem;
 }
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.8rem;
 }
 
 .card {
   background: white;
-  border-radius: 16px;
-  padding: 1.5rem;
-  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
-  cursor: pointer;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 3px 14px rgba(0,0,0,0.09);
   transition: transform 0.2s, box-shadow 0.2s;
-  text-align: center;
+  display: flex;
+  flex-direction: column;
 }
 
 .card:hover {
-  transform: translateY(-6px);
+  transform: translateY(-5px);
   box-shadow: 0 8px 24px rgba(0,0,0,0.14);
 }
 
-.emoji {
-  font-size: 3.5rem;
-  margin-bottom: 0.8rem;
+.photo-wrap {
+  position: relative;
+  width: 100%;
+  height: 210px;
+  overflow: hidden;
+  background: #e8ddd3;
 }
 
-.card h2 {
-  font-size: 1.3rem;
-  margin-bottom: 0.5rem;
-  color: #ff8c42;
+.photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
-.card p {
-  font-size: 0.95rem;
-  line-height: 1.5;
-  color: #666;
-  margin-bottom: 1rem;
-}
-
-.card button {
-  background: #ff8c42;
-  color: white;
-  border: none;
-  padding: 0.5rem 1.4rem;
+.badge {
+  position: absolute;
+  top: 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 3px 9px;
   border-radius: 20px;
-  font-size: 0.95rem;
-  cursor: pointer;
+  color: white;
+}
+
+.badge.femelle {
+  right: 10px;
+  background: #c2638a;
+}
+
+.badge.senior {
+  right: 10px;
+  top: 38px;
+  background: #7a6a55;
+}
+
+.infos {
+  padding: 1.1rem 1.2rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  flex: 1;
+}
+
+.top {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+}
+
+.top h2 {
+  font-size: 1.25rem;
+  color: #d9541e;
+}
+
+.age {
+  font-size: 0.85rem;
+  color: #888;
+  background: #f0ece7;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+.race {
+  font-size: 0.82rem;
+  color: #999;
+  font-style: italic;
+}
+
+.infos p {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #555;
+  flex: 1;
+}
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.3rem;
+}
+
+.lieu {
+  font-size: 0.8rem;
+  color: #777;
+}
+
+.prix {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #d9541e;
+  background: #fdf1ec;
+  padding: 3px 10px;
+  border-radius: 10px;
+}
+
+.btn {
+  display: block;
+  text-align: center;
+  background: #d9541e;
+  color: white;
+  text-decoration: none;
+  padding: 0.55rem 1rem;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  margin-top: 0.5rem;
   transition: background 0.2s;
 }
 
-.card button:hover {
-  background: #e67a30;
+.btn:hover {
+  background: #b8431a;
 }
 
-.overlay {
-  position: fixed;
-  inset: 0;
-  background: rgba(0,0,0,0.5);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 100;
-}
-
-.overlay.hidden {
-  display: none;
-}
-
-.modal {
-  background: white;
-  border-radius: 20px;
-  padding: 2.5rem;
-  max-width: 380px;
-  width: 90%;
+footer {
   text-align: center;
-  animation: pop 0.25s ease;
-}
-
-@keyframes pop {
-  from { transform: scale(0.85); opacity: 0; }
-  to   { transform: scale(1);    opacity: 1; }
-}
-
-.big-emoji {
-  font-size: 5rem;
-  margin-bottom: 1rem;
-}
-
-.modal h2 {
-  font-size: 1.5rem;
-  margin-bottom: 0.6rem;
-  color: #ff8c42;
-}
-
-.modal p {
-  color: #666;
-  line-height: 1.5;
-  margin-bottom: 1.5rem;
-}
-
-.modal button {
-  background: #ff8c42;
-  color: white;
-  border: none;
-  padding: 0.6rem 1.8rem;
-  border-radius: 20px;
-  font-size: 1rem;
-  cursor: pointer;
-}
-
-.modal button:hover {
-  background: #e67a30;
+  padding: 1.5rem;
+  font-size: 0.82rem;
+  color: #999;
+  border-top: 1px solid #e5ddd5;
+  margin-top: 2rem;
 }
