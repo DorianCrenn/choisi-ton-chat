@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Choisi ton chat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>🐱 Choisi ton chat</h1>
+    <p>Quel félin te correspond le mieux ?</p>
+  </header>
+
+  <main>
+    <div class="grid">
+
+      <div class="card" onclick="choisir(this)">
+        <div class="emoji">😺</div>
+        <h2>Le Câlin</h2>
+        <p>Toujours dans tes pattes, ronronne sans arrêt. Parfait pour les soirées canapé.</p>
+        <button>Choisir</button>
+      </div>
+
+      <div class="card" onclick="choisir(this)">
+        <div class="emoji">😼</div>
+        <h2>Le Sauvage</h2>
+        <p>Indépendant, mystérieux. Il vient te voir quand il veut — et c'est ça qui le rend irrésistible.</p>
+        <button>Choisir</button>
+      </div>
+
+      <div class="card" onclick="choisir(this)">
+        <div class="emoji">🙀</div>
+        <h2>Le Fou</h2>
+        <p>Court partout, attaque tes pieds, dort dans des endroits impossibles. Ne s'ennuie jamais.</p>
+        <button>Choisir</button>
+      </div>
+
+      <div class="card" onclick="choisir(this)">
+        <div class="emoji">😸</div>
+        <h2>Le Gourmand</h2>
+        <p>Motivé uniquement par la nourriture. Très facile à dresser avec des croquettes.</p>
+        <button>Choisir</button>
+      </div>
+
+      <div class="card" onclick="choisir(this)">
+        <div class="emoji">😴</div>
+        <h2>Le Paresseux</h2>
+        <p>Dort 20h par jour. Philosophe dans l'âme. Champion olympique de la sieste.</p>
+        <button>Choisir</button>
+      </div>
+
+      <div class="card" onclick="choisir(this)">
+        <div class="emoji">🐈</div>
+        <h2>Le Senior</h2>
+        <p>Sage, posé, plein d'expérience. Un regard qui en dit long. Le chat des grandes décisions.</p>
+        <button>Choisir</button>
+      </div>
+
+    </div>
+  </main>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="modal">
+      <div id="modal-emoji" class="big-emoji"></div>
+      <h2>Tu as choisi <span id="modal-nom"></span> !</h2>
+      <p id="modal-desc"></p>
+      <button onclick="fermer()">Rechoisir</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
