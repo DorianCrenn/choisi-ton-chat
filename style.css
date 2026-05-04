@@ -222,6 +222,89 @@ main {
   color: #aaa;
 }
 
+/* Carte Leboncoin */
+.card-lbc {
+  border: 2px solid #FF6E14;
+}
+
+.lbc-header {
+  background: #fff5ef;
+  padding: 1.1rem 1.2rem 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  border-bottom: 1px solid #ffe0cc;
+}
+
+.lbc-logo {
+  width: 120px;
+  height: 38px;
+  flex-shrink: 0;
+}
+
+.badge-lbc {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #FF6E14;
+  background: #fff;
+  border: 1px solid #FF6E14;
+  padding: 3px 10px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.lbc-body {
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  flex: 1;
+}
+
+.lbc-icon {
+  font-size: 2.2rem;
+  text-align: center;
+}
+
+.lbc-body h2 {
+  font-size: 1.15rem;
+  color: #FF6E14;
+  text-align: center;
+}
+
+.lbc-body p {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #555;
+  text-align: center;
+}
+
+.lbc-infos {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  background: #fff9f5;
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+}
+
+.lbc-infos li {
+  font-size: 0.88rem;
+  color: #666;
+}
+
+.btn-lbc {
+  background: #FF6E14;
+  font-size: 1rem;
+  letter-spacing: 0.01em;
+}
+
+.btn-lbc:hover {
+  background: #e05c08;
+}
+
 footer {
   text-align: center;
   padding: 1.5rem;
